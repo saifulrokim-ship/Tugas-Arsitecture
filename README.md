@@ -4,6 +4,27 @@ Aplikasi web untuk mengelola jadwal proyek dengan metode **Critical Path Method 
 
 Dibangun dengan Laravel 13, Tailwind CSS 4, dan Vite 8. Antarmuka tersedia dalam **Bahasa Indonesia dan English**.
 
+## 📸 Tangkapan Layar
+
+> **Sekilas aplikasi:** ringkasan proyek dengan daftar tugas kritis, dan Gantt chart dengan timeline serta panah dependensi. Klik gambar untuk melihat versi penuh.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="Screenshot%202026-10-24%20at%2014-37-07%20Pembangunan%20Menara%20Jaringan%20%C2%B7%20Proyekta.png">
+        <img src="Screenshot%202026-10-24%20at%2014-37-07%20Pembangunan%20Menara%20Jaringan%20%C2%B7%20Proyekta.png" alt="Ringkasan proyek Proyekta dengan jalur kritis" width="100%">
+      </a>
+      <sub><b>Ringkasan proyek</b> — durasi, jadwal, dan jalur kritis</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="Screenshot%202026-10-24%20at%2014-37-19%20Gantt%20Chart%20%C2%B7%20Proyekta.png">
+        <img src="Screenshot%202026-10-24%20at%2014-37-19%20Gantt%20Chart%20%C2%B7%20Proyekta.png" alt="Gantt chart Proyekta dengan timeline dan panah dependensi" width="100%">
+      </a>
+      <sub><b>Gantt chart</b> — timeline, dependensi, dan penanda kritis</sub>
+    </td>
+  </tr>
+</table>
+
 ## Fitur
 
 ### Proyek
@@ -195,8 +216,3 @@ Test suite mencakup perhitungan kalender kerja (`tests/Unit/WorkCalendarTest.php
 ## Lisensi
 
 Dirilis di bawah lisensi MIT.
-
-## gambar tangkapan layar
-
-![alt text](<Screenshot 2026-10-24 at 14-37-07 Pembangunan Menara Jaringan · Proyekta.png>)
-![alt text](<Screenshot 2026-10-24 at 14-37-19 Gantt Chart · Proyekta.png>)
